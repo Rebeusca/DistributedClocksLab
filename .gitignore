@@ -1,0 +1,5 @@
+# Arquivos compilados Java
+*.class
+
+# Arquivos de compilação em subpastas
+**/*.class
